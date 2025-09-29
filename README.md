@@ -35,4 +35,4 @@ playwright install
 pytest .
 ```
 </details>
-# only_tests
+
